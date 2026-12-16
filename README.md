@@ -12,7 +12,8 @@ MobileStock is a local-first Windows desktop application. Your shop inventory, c
 - **End-to-End Encryption:** Backups are encrypted locally on your PC using AES-256-GCM with your chosen passphrase before being uploaded to your own Google Drive. MobileStock does not collect, sell, or read your shop data or Google Drive files on any vendor server.
 - **Revoking Access:** You can disconnect Google Drive anytime inside MobileStock Settings or from your Google Account permissions page.
 
-For support or privacy inquiries, contact: ahulmotvani0@gmail.com.
+For support or privacy inquiries, contact: 
+rahulmotvani0@gmail.com.
 
 ---
 
